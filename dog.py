@@ -542,4 +542,3 @@ class DesktopDog:
 if __name__ == "__main__":
 
     DesktopDog()
-```
