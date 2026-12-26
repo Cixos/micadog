@@ -1,4 +1,3 @@
-python
 import tkinter as tk
 from PIL import Image, ImageTk, ImageOps
 import random
